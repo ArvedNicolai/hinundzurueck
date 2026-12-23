@@ -5,8 +5,28 @@
 var TITEL_DER_GESCHICHTE = "Der Hobbit";
 
 var kapitel = [
-  { titel: "Intro",     datei: "audio/kapitel1.mp3", bild: "bilder/kapitel1.jpg" },
-  { titel: "Erstes Kapitel - Ein unterwartetes Fest",      datei: "audio/kapitel2.mp3", bild: "bilder/kapitel2.jpg" },
+  { titel: "Intro",     datei: "audio/kapitel0.mp3", bild: "bilder/kapitel0.jpg" },
+  { titel: "Erstes Kapitel - Ein unterwartetes Fest",      datei: "audio/kapitel1.mp3", bild: "bilder/kapitel1.jpg" },
+  { titel: "Zweites Kapitel - Hammelbraten",      datei: "audio/kapitel2.mp3", bild: "bilder/kapitel2.jpg" },
+  { titel: "Drittes Kapitel - Eine kurze Rast",      datei: "audio/kapitel3.mp3", bild: "bilder/kapitel3.jpg" },
+  { titel: "Viertes Kapitel - Drüber hin und unten durch",      datei: "audio/kapitel4.mp3", bild: "bilder/kapitel4.jpg" },
+  { titel: "Fünftes Kapitel - Rätsel im Dunkeln",      datei: "audio/kapitel5.mp3", bild: "bilder/kapitel5.jpg" },
+  { titel: "Sechstes Kapitel - Aus der Pfanne ins Feuer",      datei: "audio/kapitel6.mp3", bild: "bilder/kapitel6.jpg" },
+  { titel: "Siebentes Kapitel - Ein seltsames Quartier",      datei: "audio/kapitel7.mp3", bild: "bilder/kapitel7.jpg" },
+  { titel: "Achtes Kapitel - Fliegen und Spinnen",      datei: "audio/kapitel8.mp3", bild: "bilder/kapitel8.jpg" },
+  { titel: "Neuntes Kapitel - Fässer unverzollt",      datei: "audio/kapitel9.mp3", bild: "bilder/kapitel9.jpg" },
+  { titel: "Zehntes Kapitel - Ein begeisterter Empfang",      datei: "audio/kapitel10.mp3", bild: "bilder/kapitel10.jpg" },
+  { titel: "Elftes Kapitel - Auf der Türschwelle",      datei: "audio/kapitel11.mp3", bild: "bilder/kapitel11.jpg" },
+  { titel: "Zwölftes Kapitel - Aus gutunterrichteter Quelle",      datei: "audio/kapitel12.mp3", bild: "bilder/kapitel12.jpg" },
+  { titel: "Dreizehntes Kapitel - Nicht daheim",      datei: "audio/kapitel13.mp3", bild: "bilder/kapitel13.jpg" },
+  { titel: "Vierzehntes Kapitel - Feuer und Wasser",      datei: "audio/kapitel14.mp3", bild: "bilder/kapitel14.jpg" },
+  { titel: "Fünfzehntes Kapitel - Die Wolken sammeln sich",      datei: "audio/kapitel15.mp3", bild: "bilder/kapitel15.jpg" },
+  { titel: "Sechszehntes Kapitel - Ein Dieb in der Nacht",      datei: "audio/kapitel16.mp3", bild: "bilder/kapitel16.jpg" },
+  { titel: "Siebzehntes Kapitel - Die Wolken bersten",      datei: "audio/kapitel17.mp3", bild: "bilder/kapitel17.jpg" },
+  { titel: "Achtzehntes Kapitel - Der Rückweg",      datei: "audio/kapitel18.mp3", bild: "bilder/kapitel18.jpg" },
+  { titel: "Neunzehntes Kapitel - Die letzte Etappe",      datei: "audio/kapitel19.mp3", bild: "bilder/kapitel19.jpg" },
+
+
 ];
 // =====================================================
 
